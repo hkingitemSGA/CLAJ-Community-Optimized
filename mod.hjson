@@ -1,0 +1,14 @@
+name: claj
+displayName: CLaJ Community Build
+subtitle: "Community-maintained optimized build"
+author: "Ethan Brooks"
+main: com.xpdustry.claj.client.Main
+description: '''
+Community-maintained CLaJ build with network optimizations and community compatibility.
+Only matching community builds are compatible with each other.
+'''
+version: 2.4.5
+minGameVersion: 160
+java: true
+hidden: false
+repo: hkingitemSGA/CLAJ-Community-Optimized
