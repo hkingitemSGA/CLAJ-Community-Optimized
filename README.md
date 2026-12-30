@@ -1,6 +1,6 @@
 # CLaJ Community Build
 
-A community-maintained optimized build of **CLaJ (Copy Link and Join)** for Mindustry. It keeps the familiar room-link workflow while adding transport robustness improvements and a clearly versioned community compatibility identity.
+A community-maintained build of **CLaJ (Copy Link and Join)** for Mindustry. It keeps the familiar room-link workflow and upstream protocol compatibility while adding transport robustness improvements.
 
 ## Features
 
@@ -8,7 +8,7 @@ A community-maintained optimized build of **CLaJ (Copy Link and Join)** for Mind
 - Bounded decompressed streams to avoid compressed-stream memory amplification.
 - Cleaner stream lifecycle with automatic removal of abandoned partial streams.
 - Lower per-chunk inflater overhead on large transfers.
-- Visible community build version so matching builds can be identified reliably.
+- Compatible with upstream CLaJ 2.4.x servers, rooms, and clients.
 
 ## Compatibility
 
@@ -18,11 +18,11 @@ This build uses the following mod identity:
 name: claj
 displayName: CLaJ Community Build
 version: 2.4.6
-hidden: false
+hidden: true
 author: Ethan Brooks
 ```
 
-Use the same community build on the host and on every joining client. Upstream CLaJ is marked hidden and uses a different visible mod identity, so mixing upstream and community builds is not supported.
+The mod is hidden from Mindustry's mod list and server compatibility list, matching upstream CLaJ. It can join normal Mindustry servers, official CLaJ rooms, and community CLaJ rooms; official CLaJ clients can also join rooms hosted by this build. Do not keep both this JAR and another CLaJ JAR in the mods directory at the same time.
 
 ## Installation
 
@@ -30,14 +30,14 @@ Use the same community build on the host and on every joining client. Upstream C
 2. Close Mindustry.
 3. Remove or disable the old CLaJ jar from the client mods directory.
 4. Place the downloaded JAR in the client mods directory.
-5. Start Mindustry and confirm **CLaJ Community Build** is listed as an enabled mod.
+5. Start Mindustry. Because this is a hidden CLaJ build, confirm the old non-CLaJ mod files are not conflicting; it will not appear as a normal listed mod.
 
 ## Playing with CLaJ
 
 1. The host opens the CLaJ room dialog and selects **Create Room**.
 2. Copy the generated room link and send it to the other players.
 3. Each joining player selects **Join via CLaJ** and pastes the same link.
-4. All players must be using the same community build.
+4. Community and official CLaJ 2.4.x clients can be mixed in the same room.
 
 ## Build from source
 
