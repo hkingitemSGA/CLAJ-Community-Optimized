@@ -7,7 +7,7 @@ description: '''
 Community-maintained CLaJ build with network optimizations and community compatibility.
 Only matching community builds are compatible with each other.
 '''
-version: 2.4.5
+version: 2.4.6
 minGameVersion: 160
 java: true
 hidden: false

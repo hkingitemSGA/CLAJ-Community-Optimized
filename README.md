@@ -17,7 +17,7 @@ This build uses the following mod identity:
 ```hjson
 name: claj
 displayName: CLaJ Community Build
-version: 2.4.5
+version: 2.4.6
 hidden: false
 author: Ethan Brooks
 ```
