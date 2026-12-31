@@ -1,6 +1,6 @@
 # CLaJ Community Build
 
-A community-maintained build of **CLaJ (Copy Link and Join)** for Mindustry. It keeps the familiar room-link workflow and upstream protocol compatibility while adding transport robustness improvements.
+A community-maintained build of **CLaJ (Copy Link and Join)** for Mindustry. It keeps the familiar room-link workflow while adding transport robustness improvements.
 
 ## Features
 
@@ -8,7 +8,7 @@ A community-maintained build of **CLaJ (Copy Link and Join)** for Mindustry. It 
 - Bounded decompressed streams to avoid compressed-stream memory amplification.
 - Cleaner stream lifecycle with automatic removal of abandoned partial streams.
 - Lower per-chunk inflater overhead on large transfers.
-- Compatible with upstream CLaJ 2.4.x servers, rooms, and clients.
+- Versioned community build metadata for consistent room compatibility.
 
 ## Compatibility
 
@@ -22,7 +22,7 @@ hidden: true
 author: Ethan Brooks
 ```
 
-The mod is hidden from Mindustry's mod list and server compatibility list, matching upstream CLaJ. It can join normal Mindustry servers, official CLaJ rooms, and community CLaJ rooms; official CLaJ clients can also join rooms hosted by this build. Do not keep both this JAR and another CLaJ JAR in the mods directory at the same time.
+The mod is hidden from Mindustry's normal mod list. Use the same CLaJ Community Build on the host and all joining players to avoid version mismatch prompts. Do not keep both this JAR and another CLaJ JAR in the mods directory at the same time.
 
 ## Installation
 
@@ -37,7 +37,7 @@ The mod is hidden from Mindustry's mod list and server compatibility list, match
 1. The host opens the CLaJ room dialog and selects **Create Room**.
 2. Copy the generated room link and send it to the other players.
 3. Each joining player selects **Join via CLaJ** and pastes the same link.
-4. Community and official CLaJ 2.4.x clients can be mixed in the same room.
+4. All players should use the same CLaJ Community Build.
 
 ## Build from source
 
